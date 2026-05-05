@@ -33,3 +33,9 @@ serviceAccount:
   create: true
   name: ""
   annotations: {}
+
+# Database configuration
+database:
+  user: postgres
+  password: postgres
+  name: myapp
