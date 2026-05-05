@@ -32,3 +32,4 @@ affinity: {}
 serviceAccount:
   create: true
   name: ""
+  annotations: {}
